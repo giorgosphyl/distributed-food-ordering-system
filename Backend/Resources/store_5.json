@@ -1,0 +1,37 @@
+{
+  "name": "Sweet Waffles Gazi",
+  "productCategory": [
+    "WAFFLE"
+  ],
+  "storeCategory": "BAKERY",
+  "numberOfRatings": 44,
+  "rating": "FOUR_STARS",
+  "coordinates": {
+    "latitude": 37.984082,
+    "longitude": 23.748943
+  },
+  "logoPath": "/usr/bin/images/gaziwaffles.png",
+  "numberOfProducts": 2,
+  "catalog": {
+    "inventory": {
+      "Chocolate Waffle": {
+        "product": {
+          "name": "Chocolate Waffle",
+          "productCategory": "WAFFLE",
+          "price": 16.5
+        },
+        "quantity": 150,
+        "enabled": true
+      },
+      "Strawberry Waffle": {
+        "product": {
+          "name": "Strawberry Waffle",
+          "productCategory": "WAFFLE",
+          "price": 17.8
+        },
+        "quantity": 120,
+        "enabled": true
+      }
+    }
+  }
+}

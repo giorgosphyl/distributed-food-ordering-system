@@ -1,0 +1,47 @@
+{
+  "name": "Athens Burger House",
+  "productCategory": [
+    "BURGER",
+    "SIDE"
+  ],
+  "storeCategory": "BURGER_STORE",
+  "numberOfRatings": 34,
+  "rating": "FOUR_HALF_STARS",
+  "coordinates": {
+    "latitude": 37.976557,
+    "longitude": 23.735942
+  },
+  "logoPath": "/usr/bin/images/athensburger.png",
+  "numberOfProducts": 3,
+  "catalog": {
+    "inventory": {
+      "Classic Burger": {
+        "product": {
+          "name": "Classic Burger",
+          "productCategory": "BURGER",
+          "price": 8.5
+        },
+        "quantity": 300,
+        "enabled": true
+      },
+      "Cheeseburger": {
+        "product": {
+          "name": "Cheeseburger",
+          "productCategory": "BURGER",
+          "price": 9.0
+        },
+        "quantity": 250,
+        "enabled": true
+      },
+      "Fries": {
+        "product": {
+          "name": "Fries",
+          "productCategory": "SIDE",
+          "price": 3.5
+        },
+        "quantity": 500,
+        "enabled": true
+      }
+    }
+  }
+}

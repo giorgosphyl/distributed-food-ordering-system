@@ -1,0 +1,37 @@
+{
+  "name": "Vegan Pie Exarcheia",
+  "productCategory": [
+    "PIE"
+  ],
+  "storeCategory": "BAKERY",
+  "numberOfRatings": 51,
+  "rating": "THREE_HALF_STARS",
+  "coordinates": {
+    "latitude": 47.97312,
+    "longitude": 23.729832
+  },
+  "logoPath": "/usr/bin/images/exarcheiapie.png",
+  "numberOfProducts": 2,
+  "catalog": {
+    "inventory": {
+      "Spinach Pie": {
+        "product": {
+          "name": "Spinach Pie",
+          "productCategory": "PIE",
+          "price": 4.0
+        },
+        "quantity": 300,
+        "enabled": true
+      },
+      "Pumpkin Pie": {
+        "product": {
+          "name": "Pumpkin Pie",
+          "productCategory": "PIE",
+          "price": 4.5
+        },
+        "quantity": 200,
+        "enabled": true
+      }
+    }
+  }
+}

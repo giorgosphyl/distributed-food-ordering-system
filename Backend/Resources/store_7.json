@@ -1,0 +1,37 @@
+{
+  "name": "Brunch Koukaki",
+  "productCategory": [
+    "BRUNCH"
+  ],
+  "storeCategory": "BRUNCH_STORE",
+  "numberOfRatings": 72,
+  "rating": "FOUR_STARS",
+  "coordinates": {
+    "latitude": 37.978684,
+    "longitude": 23.741172
+  },
+  "logoPath": "/usr/bin/images/koukakibrunch.png",
+  "numberOfProducts": 2,
+  "catalog": {
+    "inventory": {
+      "Avocado Toast": {
+        "product": {
+          "name": "Avocado Toast",
+          "productCategory": "BRUNCH",
+          "price": 7.5
+        },
+        "quantity": 180,
+        "enabled": true
+      },
+      "Eggs Benedict": {
+        "product": {
+          "name": "Eggs Benedict",
+          "productCategory": "BRUNCH",
+          "price": 9.0
+        },
+        "quantity": 160,
+        "enabled": true
+      }
+    }
+  }
+}

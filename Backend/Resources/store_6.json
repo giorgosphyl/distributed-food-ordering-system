@@ -1,0 +1,37 @@
+{
+  "name": "Sushi Akropolis",
+  "productCategory": [
+    "SUSHI"
+  ],
+  "storeCategory": "SUSHI_BAR",
+  "numberOfRatings": 98,
+  "rating": "FOUR_HALF_STARS",
+  "coordinates": {
+    "latitude": 37.976296,
+    "longitude": 23.746438
+  },
+  "logoPath": "/usr/bin/images/akropolisushi.png",
+  "numberOfProducts": 2,
+  "catalog": {
+    "inventory": {
+      "Salmon Roll": {
+        "product": {
+          "name": "Salmon Roll",
+          "productCategory": "SUSHI",
+          "price": 10.5
+        },
+        "quantity": 300,
+        "enabled": true
+      },
+      "Tuna Roll": {
+        "product": {
+          "name": "Tuna Roll",
+          "productCategory": "SUSHI",
+          "price": 11.0
+        },
+        "quantity": 250,
+        "enabled": true
+      }
+    }
+  }
+}

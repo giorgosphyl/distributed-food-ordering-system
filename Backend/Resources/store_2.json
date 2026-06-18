@@ -1,0 +1,37 @@
+{
+  "name": "Souvlaki Stou Psyrri",
+  "productCategory": [
+    "SOUVLAKI"
+  ],
+  "storeCategory": "SOUVLATZIDIKO",
+  "numberOfRatings": 87,
+  "rating": "FOUR_STARS",
+  "coordinates": {
+    "latitude": 37.980824,
+    "longitude": 23.726544
+  },
+  "logoPath": "/usr/bin/images/psyrri.png",
+  "numberOfProducts": 2,
+  "catalog": {
+    "inventory": {
+      "Pita Souvlaki": {
+        "product": {
+          "name": "Pita Souvlaki",
+          "productCategory": "SOUVLAKI",
+          "price": 3.0
+        },
+        "quantity": 600,
+        "enabled": true
+      },
+      "Souvlaki Plate": {
+        "product": {
+          "name": "Souvlaki Plate",
+          "productCategory": "SOUVLAKI",
+          "price": 6.5
+        },
+        "quantity": 400,
+        "enabled": true
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Thessaloniki Crepes",
+  "productCategory": [
+    "CREPE"
+  ],
+  "storeCategory": "CREPERIE",
+  "numberOfRatings": 76,
+  "rating": "FOUR_STARS",
+  "coordinates": {
+    "latitude": 37.978244,
+    "longitude": 23.736381
+  },
+  "logoPath": "/usr/bin/images/thesscrepes.png",
+  "numberOfProducts": 2,
+  "catalog": {
+    "inventory": {
+      "Nutella Crepe": {
+        "product": {
+          "name": "Nutella Crepe",
+          "productCategory": "CREPE",
+          "price": 5.5
+        },
+        "quantity": 220,
+        "enabled": true
+      },
+      "Ham & Cheese Crepe": {
+        "product": {
+          "name": "Ham & Cheese Crepe",
+          "productCategory": "CREPE",
+          "price": 6.0
+        },
+        "quantity": 200,
+        "enabled": true
+      }
+    }
+  }
+}

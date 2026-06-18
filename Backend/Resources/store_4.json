@@ -1,0 +1,37 @@
+{
+  "name": "Coffee in Kolonaki",
+  "productCategory": [
+    "COFFEE"
+  ],
+  "storeCategory": "COFFEE_SHOP",
+  "numberOfRatings": 59,
+  "rating": "FOUR_STARS",
+  "coordinates": {
+    "latitude": 37.98038,
+    "longitude": 23.742974
+  },
+  "logoPath": "/usr/bin/images/kolonakicoffee.png",
+  "numberOfProducts": 2,
+  "catalog": {
+    "inventory": {
+      "Espresso": {
+        "product": {
+          "name": "Espresso",
+          "productCategory": "COFFEE",
+          "price": 2.5
+        },
+        "quantity": 1000,
+        "enabled": true
+      },
+      "Latte": {
+        "product": {
+          "name": "Latte",
+          "productCategory": "COFFEE",
+          "price": 3.8
+        },
+        "quantity": 800,
+        "enabled": true
+      }
+    }
+  }
+}

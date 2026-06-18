@@ -1,0 +1,37 @@
+{
+  "name": "Patras Souvlaki",
+  "productCategory": [
+    "SOUVLAKI"
+  ],
+  "storeCategory": "SOUVLATZIDIKO",
+  "numberOfRatings": 39,
+  "rating": "FOUR_STARS",
+  "coordinates": {
+    "latitude": 37.978075,
+    "longitude": 23.734827
+  },
+  "logoPath": "/usr/bin/images/patrassouvlaki.png",
+  "numberOfProducts": 2,
+  "catalog": {
+    "inventory": {
+      "Pork Souvlaki": {
+        "product": {
+          "name": "Pork Souvlaki",
+          "productCategory": "SOUVLAKI",
+          "price": 2.8
+        },
+        "quantity": 500,
+        "enabled": true
+      },
+      "Chicken Souvlaki": {
+        "product": {
+          "name": "Chicken Souvlaki",
+          "productCategory": "SOUVLAKI",
+          "price": 3.0
+        },
+        "quantity": 400,
+        "enabled": true
+      }
+    }
+  }
+}

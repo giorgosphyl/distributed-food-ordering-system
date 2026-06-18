@@ -1,0 +1,37 @@
+{
+  "name": "Athens Pizza Lovers",
+  "productCategory": [
+    "PIZZA"
+  ],
+  "storeCategory": "PIZZERIA",
+  "numberOfRatings": 102,
+  "rating": "FIVE_STARS",
+  "coordinates": {
+    "latitude": 37.977422,
+    "longitude": 23.729147
+  },
+  "logoPath": "/usr/bin/images/pizzalovers.png",
+  "numberOfProducts": 2,
+  "catalog": {
+    "inventory": {
+      "Margarita": {
+        "product": {
+          "name": "Margarita",
+          "productCategory": "PIZZA",
+          "price": 7.2
+        },
+        "quantity": 200,
+        "enabled": true
+      },
+      "Pepperoni": {
+        "product": {
+          "name": "Pepperoni",
+          "productCategory": "PIZZA",
+          "price": 8.9
+        },
+        "quantity": 200,
+        "enabled": true
+      }
+    }
+  }
+}
